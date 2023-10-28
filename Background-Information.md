@@ -1,4 +1,6 @@
 **What is YogMod?**
+***
+
 YogMod is a Forge-based _Minecraft_ mod that adds the blocks from the VoxelBox Scientific texture pack used in the YogLabs videos as their own separate blocks. The VoxelBox Scientific overrode many base textures with scientific textures used specifically for the lab, meaning that playing _Minecraft_ normally and having a custom lab built using those textures necessitated texture switching, which takes a significant amount of time and is rather annoying to do. This mod allows users to have both the custom blocks and the normal blocks available at the same time.
 
 **The VoxelBox Scientific**
